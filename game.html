@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Enzo Game</title>
+</head>
+<body style="text-align:center; background:#fff3cd; font-family:sans-serif; margin-top:60px;">
+<h1>🎮 ENZO CLICK GAME 🎮</h1>
+<h2>Score: <span id="score">0</span></h2>
+<button onclick="clickGame()" style="background:red; color:white; padding:30px 50px; font-size:25px; border:none; border-radius:50%; cursor:pointer;">CLICK ME!</button>
+<br><br>
+<p>দেখি তুমি কত ক্লিক করতে পারো!</p>
+<script>
+let s = 0;
+function clickGame() {
+  s = s + 1;
+  document.getElementById('score').innerText = s;
+  if(s==10){ alert('Wow! 10 hoye geche! Tumi Pro! 🔥'); }
+  if(s==50){ alert('50!! Tumi to Hacker Pro! 😎'); }
+}
+</script>
+</body>
+</html>
