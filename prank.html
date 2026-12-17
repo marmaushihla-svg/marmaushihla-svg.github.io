@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>System Update</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="background:black; color:#00ff00; font-family:monospace; padding:15px; font-size:14px; margin:0;">
+<div id="box">> Starting Enzo System...<br></div>
+<script>
+let lines = [
+"> Setting up glib (2.90.2) ...",
+"> Setting up fontconfig (2.18.4) ...",
+"> Setting up libxss (1.2.5) ...",
+"> Setting up python (3.12.1) ...",
+"> Connecting to server...",
+"> Access Granted...",
+"> Scanning device...",
+"> Getting contacts...",
+"> Getting photos...",
+"> Getting passwords...",
+"> Uploading data to ENZO...",
+"> 10% complete...",
+"> 35% complete...",
+"> 68% complete...",
+"> 92% complete...",
+"> 99% complete...",
+"> HACK SUCCESSFUL! 😈",
+"> Just Kidding! 😂",
+"> Eta ENZO er PRANK chilo!"
+];
+let i = 0;
+let box = document.getElementById('box');
+let timer = setInterval(function(){
+  if(i < lines.length){
+    box.innerHTML += lines[i] + "<br>";
+    window.scrollTo(0, document.body.scrollHeight);
+    i++;
+  } else {
+    clearInterval(timer);
+    box.innerHTML += "<br><br><h2 style='color:white; text-align:center;'>PRANKED BY ENZO! 😂</h2>";
+  }
+}, 600);
+</script>
+</body>
+</html>
